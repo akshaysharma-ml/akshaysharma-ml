@@ -21,7 +21,7 @@ I build end-to-end ML and RAG-based GenAI applications in Python. At **Survetric
 | [**Handwritten Digit Recognition (MNIST)**](https://github.com/akshaysharma-ml/Handwritten_Digit_Recognition_-MNIST-) | End-to-end digit recognition app using a Sequential Neural Network. | Python, TensorFlow, Keras |
 | [**Gift Distribution Tracker**](https://github.com/akshaysharma-ml/GIFT_DISTRIBUTION_TRACKER) | Policy-based gift eligibility tracker that de-duplicates by customer ID. | Python |
 | [**Power BI Forecasting Dashboard**](https://github.com/akshaysharma-ml/Power_BI_forecastin_dashboard-) | Interactive dashboard to analyze and forecast sales performance. | Power BI |
-| [**Song Recommendation**](https://github.com/akshaysharma-ml/Song_recommendation) | Recommends songs from linguistic and thematic similarity in track metadata. | Python, NLP, Jupyter |
+| [**Song Recommendation**](https://github.com/akshaysharma-ml/Song_recommendation) | Recommends songs from linguistic and thematic similarity in track metadata.[Live demo](https://akshay-song-recommendation.streamlit.app) | Python, NLP, Jupyter |
 | [**Border Guard Drone (Game)**](https://github.com/akshaysharma-ml/YOUR-DRONE-REPO-NAME) | Drone simulation game built in Godot, connected to my interest in UAS and defence drone technology. | Godot, GDScript |
 
 ---
