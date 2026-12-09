@@ -1,18 +1,79 @@
-# 💫 About Me:
-Machine Learning Engineer(B.Tech-AI&ML,2027) with hands on experience in building end-to-end ML and RAG based GenAI applications in Python. <br>Built production Flask applications at Survetrics Solutions Pvt. Ltd. with 98% recociliation accuracy.<br>
+# Hi, I'm Akshay Sharma 👋
 
+**Machine Learning Engineer | B.Tech AI & ML (2027)**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/akshay-sharma-8b0576380) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akshaykalyanpur8@gmail.com) 
+I build end-to-end ML and RAG-based GenAI applications in Python. At **Survetrics Solutions Pvt. Ltd.**, I built production Flask applications for financial data reconciliation with **98% reconciliation accuracy**.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=akshaysharma-ml&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=akshaysharma-ml&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=akshaysharma-ml&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+📍 Ghaziabad, India &nbsp;|&nbsp; 🎯 Open to ML Engineer internships and roles &nbsp;|&nbsp; 🚁 Interested in drone and autonomous systems
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshay-sharma-8b0576380)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:akshaykalyanpur8@gmail.com)
 
 ---
-[![](https://komarev.com/ghpvc/?username=akshaysharma-ml&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Featured Projects
+
+| Project | What it does | Tech |
+|---|---|---|
+| [**Data Reconciliation Automation Tool**](https://github.com/akshaysharma-ml/Data-Reconciliatioin-Automation-Tool) | Reconciles bank/UPI statements against an internal member ledger across multiple bank formats, with a Streamlit interface. Production version reached 98% accuracy. | Python, Pandas, Flask, Streamlit |
+| [**Churn Prediction System**](https://github.com/akshaysharma-ml/Churn_Prediction_System) | Predicts customer churn with an ML model. [Live demo](https://akshay-churn-predictor.streamlit.app) | Python, Scikit-learn, Streamlit |
+| [**WhatsApp AI Auto-Responder**](https://github.com/akshaysharma-ml/WhatsApp-AI-Auto-Responder) | Bot that replies to WhatsApp messages with human-like responses generated by a cloud LLM. | Python, Selenium, OpenRouter API |
+| [**Handwritten Digit Recognition (MNIST)**](https://github.com/akshaysharma-ml/Handwritten_Digit_Recognition_-MNIST-) | End-to-end digit recognition app using a Sequential Neural Network. | Python, TensorFlow, Keras |
+| [**Gift Distribution Tracker**](https://github.com/akshaysharma-ml/GIFT_DISTRIBUTION_TRACKER) | Policy-based gift eligibility tracker that de-duplicates by customer ID. | Python |
+| [**Power BI Forecasting Dashboard**](https://github.com/akshaysharma-ml/Power_BI_forecastin_dashboard-) | Interactive dashboard to analyze and forecast sales performance. | Power BI |
+| [**Song Recommendation**](https://github.com/akshaysharma-ml/Song_recommendation) | Recommends songs from linguistic and thematic similarity in track metadata. | Python, NLP, Jupyter |
+| [**Border Guard Drone (Game)**](https://github.com/akshaysharma-ml/YOUR-DRONE-REPO-NAME) | Drone simulation game built in Godot, connected to my interest in UAS and defence drone technology. | Godot, GDScript |
+
+---
+
+## 💻 Tech Stack
+
+**Languages & Web**
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![SQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
+
+**ML & AI**
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+
+**Backend & Deployment**
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FE4B4B?style=flat&logo=streamlit&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat&logo=docker&logoColor=white)
+
+**Data Viz & Automation**
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
+
+**Game Dev & Tools**
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godot-engine&logoColor=white)
+![Git](https://img.shields.io/badge/GitHub-121011?style=flat&logo=github&logoColor=white)
+
+---
+
+## 💼 Experience
+
+- **Survetrics Solutions Pvt. Ltd.** – Built production Flask applications for financial data reconciliation (98% accuracy).
+- **SoftGrowthTech** – Internship (add one quantified line).
+- **Future Interns** – Internship (add one quantified line).
+
+## 🎓 Education
+
+- **B.Tech in Artificial Intelligence & Machine Learning**, expected 2027
+
+## 🎯 Currently
+
+- Building more end-to-end ML and RAG-based GenAI projects
+- Preparing for GATE 2028, with a long-term goal in UAS / drone technology
+
+---
+
+📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/akshay-sharma-8b0576380) · [Email](mailto:akshaykalyanpur8@gmail.com)
