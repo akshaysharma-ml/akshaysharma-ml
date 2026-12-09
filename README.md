@@ -62,17 +62,17 @@ I build end-to-end ML and RAG-based GenAI applications in Python. At **Survetric
 ## 💼 Experience
 
 - **Survetrics Solutions Pvt. Ltd.** – Built production Flask applications for financial data reconciliation (98% accuracy).
-- **SoftGrowthTech** – Internship (add one quantified line).
-- **Future Interns** – Internship (add one quantified line).
+- **SoftGrowthTech** – Internship(Virtual).
+- **Future Interns** – Internship(Virtual).
 
 ## 🎓 Education
 
-- **B.Tech in Artificial Intelligence & Machine Learning**, expected 2027
+- **B.Tech in Artificial Intelligence & Machine Learning**,2027
 
 ## 🎯 Currently
 
 - Building more end-to-end ML and RAG-based GenAI projects
-- Preparing for GATE 2028, with a long-term goal in UAS / drone technology
+- Long-term goal in UAS / drone technology
 
 ---
 
